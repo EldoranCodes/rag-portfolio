@@ -1,0 +1,8 @@
+/home/nard/myProj/RAGSuport/simpleRag/src/main/java/com/portfolio/rag/PortfolioRagApplication.java
+/home/nard/myProj/RAGSuport/simpleRag/src/main/java/com/portfolio/rag/config/SecurityConfig.java
+/home/nard/myProj/RAGSuport/simpleRag/src/main/java/com/portfolio/rag/config/VectorStoreConfig.java
+/home/nard/myProj/RAGSuport/simpleRag/src/main/java/com/portfolio/rag/config/WebConfig.java
+/home/nard/myProj/RAGSuport/simpleRag/src/main/java/com/portfolio/rag/controller/ChatController.java
+/home/nard/myProj/RAGSuport/simpleRag/src/main/java/com/portfolio/rag/dto/ChatRequest.java
+/home/nard/myProj/RAGSuport/simpleRag/src/main/java/com/portfolio/rag/service/DocumentService.java
+/home/nard/myProj/RAGSuport/simpleRag/src/main/java/com/portfolio/rag/service/RagService.java

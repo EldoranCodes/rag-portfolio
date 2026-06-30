@@ -1,0 +1,19 @@
+server:
+  port: 10000
+
+spring:
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          # model: llama3.2
+          model: qwen3.5:0.8b
+          temperature: 0.3
+      embedding:
+        options:
+          model: nomic-embed-text
+
+app:
+  api-key: portfolio-rag-key-2026
+  knowledge-path: knowledge
